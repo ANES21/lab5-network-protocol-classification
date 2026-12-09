@@ -1,4 +1,4 @@
-# Lab 5: Network Traffic Classification
+# Lab 5: Network Traffic Classification ML
 
 A Python workflow for classifying network traffic protocols (`TCP`, `SNMP`, `ICMP`, `DNS`, `DHCP`, `UDP`, `ARP`) from `LAB5_network_traffic.csv` using Decision Tree, Random Forest, and Logistic Regression models, along with duplicate, leakage, and stratified cross-validation checks.
 
